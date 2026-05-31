@@ -92,14 +92,7 @@ The animation is **paused by default** and only **runs on hover**:
 
 ---
 
-## 🌐 Browser Support
 
-| Browser | Support |
-|---------|---------|
-| Chrome  | ✅ Full |
-| Edge    | ✅ Full |
-| Firefox | ⚠️ Partial (`@property` support limited) |
-| Safari  | ⚠️ Partial |
 
 > **Note:** The `@property` rule for animating custom CSS properties works best in **Chromium-based browsers**.
 
